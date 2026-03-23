@@ -1,0 +1,20 @@
+[
+    {
+        "question": "What Native American tribe did chief Crazy Horse lead?",
+        "A": "Apache",
+        "B": "Comanche",
+        "C": "Sioux",
+        "D": "Iroquois",
+        "answer": "C",
+        "userSelectedAnswer": "A"
+    },
+    {
+        "question": "Who was the first First Lady to run for political office?",
+        "A": "Hillary Clinton",
+        "B": "Rosalynn Carter",
+        "C": "Bess Truman",
+        "D": "Eleanor Roosevelt",
+        "answer": "A",
+        "userSelectedAnswer": "B"
+    }
+]
